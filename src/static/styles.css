@@ -142,3 +142,62 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-section {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.participants-section strong {
+  color: #1a237e;
+  font-size: 14px;
+}
+
+.participants-section ul {
+  margin-top: 8px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.participants-section li {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.participants-section li:last-child {
+  margin-bottom: 0;
+}
+
+.delete-participant {
+  color: #c62828;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  margin-left: 10px;
+  transition: color 0.2s;
+}
+
+.delete-participant:hover {
+  color: #b71c1c
+
+.participants-section li:last-child {
+  margin-bottom: 0;
+}
+
+.delete-participant {
+  color: #c62828;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  margin-left: 10px;
+  transition: color 0.2s;
+}
+
+.delete-participant:hover {
+  color: #b71c1c;
+}
